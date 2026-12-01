@@ -50,7 +50,7 @@ h1 {
     font-family: 'Oxanium', sans-serif;
     color: #4682B4;
     text-align: center;
-    margin-top: 100px;
+    margin-top: 60px;
     
 }
 
@@ -109,7 +109,7 @@ img {
     width: 150px;
     height: 150px;
     display: flex;
-    margin: 70px auto 30px ;
+    margin: 50px auto 30px ;
 }
 
 p {
