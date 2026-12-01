@@ -332,7 +332,7 @@ p {
        font-size: 25px;
        width: 100%;
        height: auto;
-       color: black;
+       color:#fff8dc;
 }
 
 @media (min-width: 768px) {
