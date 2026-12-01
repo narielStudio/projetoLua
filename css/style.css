@@ -382,7 +382,7 @@ p {
 }
 
 .ptela2 {
-    width: 70%;
+    width: 65%;
     margin: 0 auto;
     font-size: 14px;
 }
@@ -390,4 +390,5 @@ p {
 span {
     color: white;
     text-align: center;
+    margin:0 auto;
 }
