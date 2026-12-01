@@ -14,7 +14,7 @@ body {
     background-color: #353544;
     background-size: cover;
     background-position: center;
- 
+     
     
 }
 .tela2 {
@@ -112,6 +112,10 @@ img {
     margin: 50px auto 30px ;
 }
 
+.tela1 p {
+    width: 75%;
+    margin: 0 auto;
+}
 p {
     font-family: 'Orbitron', sans-serif;
     text-align: center;
@@ -375,4 +379,15 @@ p {
                  0 0 25px #483D8B, 
                  0 0 45px #6b8cff;
     margin-bottom: 0;
+}
+
+.ptela2 {
+    width: 70%;
+    margin: 0 auto;
+    font-size: 14px;
+}
+
+span {
+    color: white;
+    text-align: center;
 }
