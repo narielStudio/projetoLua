@@ -12,4 +12,4 @@ mais especial e com um presente único, diferente e interativo.</p>
 <h5 align="center">Entre em contato para saber mais.</h5>
 <hr>
 <h4 align="center">Acesse o Link abaixo para descobrir esse Universo:</h4>
-<a href="github.com/narielStudio/projetoLua.git/index.html"><h4 align="center">Quer a Lua ?</h4>
+<a href="narielstudio.github.io/projetoLua/index.html"><h4 align="center">Quer a Lua ?</h4>
